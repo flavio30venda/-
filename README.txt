@@ -1,0 +1,1 @@
+Coloque sua imagem 'favicon.png' nesta pasta (mesmo nível do index.html). Assim o ícone aparecerá na aba do navegador.
